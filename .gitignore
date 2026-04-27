@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Audit reports
+PROJECT_LOGIC_AUDIT_REPORT.txt
+
+# Non-essential files
+*.txt
+*.md
+!README.md
+

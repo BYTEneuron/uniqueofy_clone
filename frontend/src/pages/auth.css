@@ -1,0 +1,137 @@
+.auth-container {
+  max-width: 440px;
+  margin: 80px auto 40px;
+  padding: 44px 32px;
+  background: var(--color-surface);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-lg);
+  text-align: center;
+  color: var(--color-text);
+  animation: slideUp 0.4s ease-out;
+}
+
+.auth-title {
+  font-size: 1.8rem;
+  margin-bottom: 36px;
+  color: var(--color-text);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.auth-field label {
+  display: block;
+  text-align: left;
+  margin-bottom: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+/* Phone Input Styling */
+.auth-phone-wrapper {
+  display: flex;
+  align-items: center;
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: var(--color-surface);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.auth-phone-wrapper:focus-within {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(17, 24, 39, 0.08);
+}
+
+.auth-country-code {
+  background: var(--color-surface-secondary);
+  padding: 14px 16px;
+  font-size: 1rem;
+  color: var(--color-text);
+  font-weight: 700;
+  border-right: 1.5px solid var(--color-border);
+}
+
+.auth-input-tel {
+  flex: 1;
+  padding: 14px;
+  border: none;
+  background: var(--color-surface);
+  color: var(--color-text);
+  outline: none;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+/* Standard Input */
+.auth-input {
+  width: 100%;
+  padding: 14px;
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-size: 1rem;
+  color: var(--color-text);
+  outline: none;
+  background: var(--color-surface);
+  box-sizing: border-box;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.auth-input:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(17, 24, 39, 0.08);
+}
+
+.auth-helper-text {
+  margin-top: 18px;
+  font-size: 0.9rem;
+  color: var(--color-text-secondary);
+}
+
+/* Buttons */
+.auth-btn {
+  width: 100%;
+  padding: 14px;
+  background: var(--color-primary);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius-md);
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all var(--transition-base);
+  margin-top: 12px;
+  letter-spacing: 0.01em;
+}
+
+.auth-btn:hover {
+  background: var(--color-primary-hover);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+.auth-btn:disabled {
+  background: #d1d5db;
+  color: #9ca3af;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Error Message */
+.auth-error {
+  color: var(--color-danger);
+  font-size: 0.88rem;
+  margin-top: 8px;
+  text-align: left;
+  font-weight: 500;
+}
